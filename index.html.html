@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C Programming Assignment - Nirmal Soni</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-header">
+    <h1>C Programming Assignment</h1>
+    <p>By - Nirmal Soni - BCA 1 Semester - Dezyne École College</p>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Program List</h2>
+      <nav class="program-list">
+        <a href="#p1" class="program-btn">Program 1</a>
+        <a href="#p2" class="program-btn">Program 2</a>
+        <a href="#p3" class="program-btn">Program 3</a>
+        <a href="#p4" class="program-btn">Program 4</a>
+        <a href="#p5" class="program-btn">Program 5</a>
+        <a href="#p6" class="program-btn">Program 6</a>
+        <a href="#p7" class="program-btn">Program 7</a>
+        <a href="#p8" class="program-btn">Program 8</a>
+        <a href="#p9" class="program-btn">Program 9</a>
+        <a href="#p10" class="program-btn">Program 10</a>
+        <a href="#p11" class="program-btn">Program 11</a>
+        <a href="#p12" class="program-btn">Program 12</a>
+        <a href="#p13" class="program-btn">Program 13</a>
+        <a href="#p14" class="program-btn">Program 14</a>
+        <a href="#p15" class="program-btn">Program 15</a>
+        <a href="#p16" class="program-btn">Program 16</a>
+        <a href="#p17" class="program-btn">Program 17</a>
+        <a href="#p18" class="program-btn">Program 18</a>
+        <a href="#p19" class="program-btn">Program 19</a>
+        <a href="#p20" class="program-btn">Program 20</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <section id="p1" class="card">
+        <h2>ASSIGNMENT-1 | Q.17 WAP to input student name and three subject marks from user and print its name, total of marks, percentage and division using else if ladder.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    char name[30];
+    float cp, cf, os, total, per;
+    printf("Enter Student Details --\n");
+    printf("Enter Student Name --\n");
+    scanf("%[^\n]s", name);
+    printf("Enter Student Marks --\n");
+    printf("C Programming (0-100) --");
+    scanf("%f", &amp;cp);
+    printf("Computer Fundamentals (0-100)--");
+    scanf("%f", &amp;cf);
+    printf("Operating System(0-100)--");
+    scanf("%f", &amp;os);
+    total = cp + cf + os;
+    per = (total * 100) / 300;
+    printf("\nStudent Details are --\n");
+    printf("Student Name --%s\n", name);
+    printf("C Programming --%.2f\n", cp);
+    printf("Computer Fundamentals --%.2f\n", cf);
+    printf("Operating System --%.2f\n", os);
+    printf("Total Marks --%.2f /300\n", total);
+    printf("Percentage --%.2f %%\n", per);
+    printf("Division --");
+    if (per &gt;= 60) printf("First Division\n");
+    else if (per &gt;= 45) printf("Second Division\n");
+    else if (per &gt;= 36) printf("Third Division\n");
+    else printf("Fail\n");
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter Student Details --
+Enter Student Name --
+Nirmal soni
+Enter Student Marks --
+C Programming (0-100) --99
+Computer Fundamentals (0-100)--86
+Operating System(0-100)--67
+
+Student Details are --
+Student Name --Nirmal soni
+C Programming --99.00
+Computer Fundamentals --86.00
+Operating System --0.00
+Total Marks --185.00 /300
+Percentage --61.67 %
+Division --First Division
+
+Process returned 0 (0x0)   execution time : 9.681 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p2" class="card">
+        <h2>ASSIGNMENT-2 | Q.19 WAP to input a number from user and check number is one, two or three digit using else if ladder.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int n;
+    char c;
+    system("cls");
+    printf("Enter a number --");
+    scanf("%d", &amp;n);
+    if (n &gt;= 0 &amp;&amp; n &lt;= 9) printf("Number %d is one digit Number\n", n);
+    else if (n &gt;= 10 &amp;&amp; n &lt;= 99) printf("Number %d is two digit number\n", n);
+    else if (n &gt;= 100 &amp;&amp; n &lt;= 999) printf("Number %d is three digit number\n", n);
+    else printf("Wrong input..Please input again..");
+    printf("\n\nDo you want to continue this code.\nPress 1 else any key..");
+    c = getch();
+    if (c == '1') main();
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter a number --12
+Number 12 is two digit number
+
+Do you want to continue this code.
+Press 1 else any key..
+
+Process returned 13 (0xD)   execution time : 7.600 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p3" class="card">
+        <h2>ASSIGNMENT-3 | Q.22 WAP to input television price from user and calculate net television amount.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    float price, dis, netamt;
+    char c;
+    printf("Television Price Calculator..\n\n");
+    printf("1. Color Television\n2. Black &amp; White TELEVISION\n3. Exit\n");
+    c = getch();
+    if (c == '1') {
+        /* 24" -&gt; 10%, 32" -&gt; 15% */
+    } else if (c == '2') {
+        printf("\nBlack &amp; White Television\nEnter Television Amount --");
+        scanf("%f", &amp;price);
+        dis = price * 12 / 100;
+        netamt = price - dis;
+        printf("\nTelevision price -- %.2f\ndiscount Amount -- %.2f\nTelevision Net Amount -- %.2f", price, dis, netamt);
+    } else if (c == '3') exit(0);
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Television Price Calculator..
+1. Color Television
+2. Black &amp; White TELEVISION
+3. Exit
+
+Black &amp; White Television
+Enter Television Amount --20000
+Television price -- 20000.00
+discount Amount -- 2400.00
+Television Net Amount -- 17600.00
+
+Process returned 33 (0x21)   execution time : 10.957 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p4" class="card">
+        <h2>ASSIGNMENT-4 | Q.27 WAP to input a number from user and print number is palindrome or not using while loop.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int N, temp, rev = 0;
+    printf("Palindrome Number Checker --\n\n");
+    printf("Enter a Number --");
+    scanf("%d", &amp;N);
+    temp = N;
+    while (N &gt; 0) { rev = rev * 10 + (N % 10); N = N / 10; }
+    if (temp == rev) printf("Number %d is a Palindrome Number \n\n", temp);
+    else printf("Number %d is not a Palindrome Number \n\n", temp);
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Palindrome Number Checker --
+
+Enter a Number --20
+Number 20 is not a Palindrome Number
+
+Process returned 39 (0x27)   execution time : 4.265 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p5" class="card">
+        <h2>ASSIGNMENT-5 | Q.28 WAP to input a number from user and check number is prime or not using while loop.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int N, i = 2, c = 0;
+    printf("Enter a Number - ");
+    scanf("%d", &amp;N);
+    while (i &lt;= N) { if (N % i == 0) c++; i++; }
+    if (c == 1) printf("Number %d is prime number.\n", N);
+    else printf("Number %d is not prime number.\n", N);
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter a Number - 20
+Number 20 is not prime number.
+
+Process returned 31 (0x1F)   execution time : 4.750 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p6" class="card">
+        <h2>ASSIGNMENT-6 | Q.29 WAP to input a limit from user and print all Armstrong numbers between limit.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int N, l, p, i, arm = 0, Lim, j;
+    printf("Enter a Limit --");
+    scanf("%d", &amp;Lim);
+    printf("\n\nAll Armstrong Between Limit are -- \n\n");
+    for (j = 1; j &lt;= Lim; j++) {
+        for (N = j, l = 0; N &gt; 0; l++, N = N / 10);
+        for (N = j, arm = 0; N &gt; 0; N = N / 10) {
+            for (p = 1, i = 1; i &lt;= l; i++) p = p * (N % 10);
+            arm = arm + p;
+        }
+        if (arm == j) printf("%d ", arm);
+    }
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter a Limit --30
+
+All Armstrong Between Limit are --
+
+1 2 3 4 5 6 7 8 9
+
+Process returned 30 (0x1E)   execution time : 4.813 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p7" class="card">
+        <h2>ASSIGNMENT-7 | Q.32 WAP to print a Diamond Pattern or input a limit from user to print a Diamond Pattern.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int N, i, j, X = 1, S;
+    printf("Enter a Limit --");
+    scanf("%d", &amp;N);
+    S = N;
+    printf("\nDiamond Pattern -- \n\n");
+    for (i = 1; i &lt;= N + N - 1; i++) {
+        for (j = 1; j &lt;= S; j++) printf(" ");
+        for (j = 1; j &lt;= X; j++) printf("X");
+        X = (i &lt; N) ? ++X : --X;
+        S = (i &lt; N) ? --S : ++S;
+        printf("\n");
+    }
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter a Limit --6
+
+Diamond Pattern --
+
+      X
+     XX
+    XXX
+   XXXX
+  XXXXX
+ XXXXXX
+  XXXXX
+   XXXX
+    XXX
+     XX
+      X
+
+Process returned 11 (0xB)   execution time : 4.113 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p8" class="card">
+        <h2>ASSIGNMENT-8 | Q.34 WAP to input a number from user and print its binary number.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int N, i, t;
+    char out[33];
+    printf("Enter a Number for find binary --");
+    scanf("%d", &amp;N);
+    t = N;
+    printf("Value of N is -- %d\n\n", N);
+    for (i = 0; N &gt; 0; N = N / 2, i++) out[i] = 48 + (N % 2);
+    out[i] = '\0';
+    strrev(out);
+    printf("Binary of %d is -- %s", t, out);
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter a Number for find binary --16
+Value of N is -- 16
+
+Binary of 16 is -- 10000
+Process returned 24 (0x18)   execution time : 3.355 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p9" class="card">
+        <h2>ASSIGNMENT-9 | Q.35 WAP to input 10 array elements from user and find first and second maximum numbers.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int arr[] = {44,55,33,22,45,8,2,23,1,4};
+    int N = 10, m1, m2, i;
+    printf("Array Element are -- \n\n");
+    for (i = 0; i &lt; N; i++) printf("%d ", arr[i]);
+    m1 = m2 = 0;
+    for (i = 0; i &lt; N; i++) {
+        if (arr[i] &gt; m1) { m2 = m1; m1 = arr[i]; }
+        else if (arr[i] &gt; m2 &amp;&amp; arr[i] &lt; m1) m2 = arr[i];
+    }
+    printf("\n\nFirst Max -- %d \n\nSecond Max -- %d \n\n", m1, m2);
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Array Element are --
+
+44 55 33 22 45 8 2 23 1 4
+
+First and Second Max Element are --
+
+First Max -- 55
+Second Max -- 45
+
+Process returned 19 (0x13)   execution time : 0.017 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p10" class="card">
+        <h2>ASSIGNMENT-10 | Q.37 WAP to input 10 elements from user and search an element that is given by user and print it.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void LinearSearch();
+void BinarySearch();
+void main() {
+    char c;
+    system("cls");
+    printf("Searching Module ... \n\n1. Linear Search\n2. Binary Search\n3. Exit\n");
+    c = getch();
+    if (c == '1') LinearSearch();
+    else if (c == '2') BinarySearch();
+    else if (c == '3') exit(0);
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Linear Search Module...
+Array Elements are --
+
+44 55 33 22 45 8 2 23 1 4
+
+Enter Data for Find in Array -- 33
+Data Found 33
+
+Do you want to continue.. press 1 else any key...
+
+Process returned 0 (0x0)   execution time : 5.420 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p11" class="card">
+        <h2>ASSIGNMENT-11 | Q.38 WAP to input 10 elements from user and insert new element at a given position by user.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int arr[11] = {1,2,3,4,5,6,7,8,9,10};
+    int i, DATA, POS, N = 10;
+    printf("Array Elements are --\n");
+    scanf("%d", &amp;DATA);
+    printf("\nEnter Position for insert new element");
+    scanf("%d", &amp;POS);
+    for (i = N; i &gt; POS; i--) arr[i] = arr[i - 1];
+    arr[POS] = DATA;
+    N = N + 1;
+    for (i = 0; i &lt; N; i++) printf("%d ", arr[i]);
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Array Element are --
+1 2 3 4 5 6 7 8 9 10
+Enter New Element Data -- 1
+Enter Position for insert New Element -- 2
+After Insert new element, Array Elements --
+1 2 1 3 4 5 6 7 8 9 10
+
+Process returned 11 (0xB)   execution time : 30.604 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+      <section id="p8" class="card">
+        <h2>ASSIGNMENT-8 | Q.34 WAP to input a number from user and print its binary number.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int N, i, t;
+    char out[33];
+    printf("Enter a Number for find binary --");
+    scanf("%d", &amp;N);
+    t = N;
+    printf("Value of N is -- %d\n\n", N);
+    for (i = 0; N &gt; 0; N = N / 2, i++) out[i] = 48 + (N % 2);
+    out[i] = '\0';
+    strrev(out);
+    printf("Binary of %d is -- %s", t, out);
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter a Number for find binary --16
+Value of N is -- 16
+
+Binary of 16 is -- 10000
+Process returned 24 (0x18)   execution time : 3.355 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+     
+      <section id="p13" class="card">
+        <h2>ASSIGNMENT-13 | Q.43 WAP to input a number from user and print it into the following series. (Input - 124, Output: 1, 12, 124, 2, 24, 4)</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+#include &lt;stdlib.h&gt;
+void main() {
+    int n = 124, i, j, k;
+    char c[10], t[10];
+    printf("Enter a number--");
+    scanf("%d", &amp;n);
+    int l = strlen(itoa(n, t, 10));
+    for (i = 0; i &lt; l; i++) {
+        for (j = i, k = 0; j &lt; l; j++) {
+            c[k++] = t[j];
+            c[k] = '\0';
+            printf("%s ", c);
+        }
+    }
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter a number--124
+1 12 124 2 24 4
+
+Process returned 3 (0x3)   execution time : 0.031 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p14" class="card">
+        <h2>ASSIGNMENT-14 | Q.51 WAP to declare two 3X3 matrix and input dimensions by user and then check it, if dimensions are correct then multiply it.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+int main() {
+    int A[3][3], B[3][3], C[3][3];
+    int R1, C1, R2, C2, i, j, k;
+    scanf("%d %d %d %d", &amp;R1, &amp;C1, &amp;R2, &amp;C2);
+    if (C1 == R2) {
+        /* input A &amp; B, multiply into C, print C */
+    } else printf("\n\nWrong Rows and Columns....");
+    return 0;
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter rows and columns
+Enter first matrix rows and columns
+Enter Row size --3
+Column size--3
+Enter second matrix rows and columns
+Enter Row size --3
+Column size--3
+First matrix elements are--1 2 3 4 5 6 7 8 9
+Second matrix elements are--1 2 3 4 5 6 7 8 9
+
+After Multiplication--
+
+30 36 42
+66 81 96
+102 126 150
+
+Process returned 0 (0x0)   execution time : 13.631 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p15" class="card">
+        <h2>ASSIGNMENT-15 | Q.41 WAP to input 10 elements from user and sort it in ascending order using Selection Sort &amp; bubble sort.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void selectionsort();
+void bubblesort();
+void main() {
+    char c;
+    system("cls");
+    printf("1.Selection Sort..\n2.Bubble Sort..\n3.Exit\n");
+    c = getch();
+    if (c == '1') selectionsort();
+    else if (c == '2') bubblesort();
+    else if (c == '3') exit(0);
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>1.Selection Sort..
+2.Bubble Sort..
+3.Exit
+Enter 10 elements:
+1 2 3 4 5 6 7 8 9 0
+Array Elements
+1 2 3 4 5 6 7 8 9 0
+Sorted Array
+0 1 2 3 4 5 6 7 8 9
+Do you wish to continue? Press 1, else any other key..
+
+Process returned 0 (0x0)   execution time : 8.120 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p16" class="card">
+        <h2>ASSIGNMENT-16 | Q.47 WAP to input 3X3 matrix from user and print sum of all rows elements.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+int main() {
+    int arr[3][3], i, j, sum = 0;
+    printf("Enter Matrix Elements --\n");
+    for (i = 0; i &lt; 3; i++) for (j = 0; j &lt; 3; j++) scanf("%d", &amp;arr[i][j]);
+    printf("\n Matrix with sum of Row Elements \n\n");
+    for (i = 0; i &lt; 3; i++) {
+        sum = 0;
+        for (j = 0; j &lt; 3; j++) { printf("%d ", arr[i][j]); sum += arr[i][j]; }
+        printf("=%d\n", sum);
+    }
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter Matrix Elements --
+1 2 3
+4 5 6
+7 8 9
+
+Matrix with sum of Row Elements
+
+1 2 3 =6
+4 5 6 =15
+7 8 9 =24
+
+Process returned 0 (0x0)   execution time : 6.736 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p17" class="card">
+        <h2>ASSIGNMENT-17 | Q.48 WAP to input 3X3 matrix from user and print sum of all column element.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int arr[3][3], out[3], i, j, sum = 0;
+    printf("Enter Column Elements\n");
+    for (i = 0; i &lt; 3; i++) for (j = 0; j &lt; 3; j++) scanf("%d", &amp;arr[i][j]);
+    for (i = 0; i &lt; 3; i++) {
+        sum = 0;
+        for (j = 0; j &lt; 3; j++) { printf("%d ", arr[i][j]); sum += arr[j][i]; }
+        out[i] = sum;
+        printf("\n");
+    }
+    printf("---------\n%d %d %d", out[0], out[1], out[2]);
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter Column Elements
+1 4 7
+2 5 8
+3 6 9
+Matrix with sum of Column Elements
+
+1 4 7
+2 5 8
+3 6 9
+---------
+6 15 24
+
+Process returned 7 (0x7)   execution time : 18.564 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p18" class="card">
+        <h2>ASSIGNMENT-18 | Q.54 WAP to input a String from user and print it in the following pattern. (Example: Input Data - DOG, Output - D, DO, DOG, O, OG, G)</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+int main() {
+    char c[10], t[10];
+    int i, j, k;
+    printf("Enter a string --");
+    gets(c);
+    printf("\n\nSeries of string is --\n\n ");
+    for (i = 0; c[i] != '\0'; i++) {
+        for (j = i, k = 0; c[j] != '\0'; j++) {
+            t[k++] = c[j];
+            t[k] = '\0';
+            printf("%s ", t);
+        }
+    }
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter a string --cat
+
+Series of string is --
+
+c
+ca
+cat
+a
+at
+t
+
+Process returned 0 (0x0)   execution time : 4.485 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p19" class="card">
+        <h2>ASSIGNMENT-19 | Q.61 WAP to input a limit from user and print the following series. (1, 8, 72, 46, 521... n)</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int N, i, c, r;
+    printf("Enter a Limit --");
+    scanf("%d", &amp;N);
+    printf("Series is--");
+    for (i = 1; i &lt;= N; i++) {
+        c = i * i * i;
+        for (r = 0; c &gt; 0; c = c / 10) r = r * 10 + (c % 10);
+        printf("%d ", r);
+    }
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter a Limit --12
+Series is--1 8 72 46 521 612 343 215 927 1 1331 8271
+
+Process returned 12 (0xC)   execution time : 5.100 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+
+      <section id="p20" class="card">
+        <h2>ASSIGNMENT-20 | Q.62 WAP to input a limit from user and print Fibonacci Series.</h2>
+        <div class="block">
+          <div class="block-label">CODE</div>
+          <pre class="code-box"><code>#include &lt;stdio.h&gt;
+void main() {
+    int N, i, a = 0, b = 1, c;
+    printf("Enter a Limit--");
+    scanf("%d", &amp;N);
+    printf("Fibonaaci Series are--\n\n");
+    for (i = 0; i &lt;= N; i++) {
+        if (i &lt;= 1) printf("%d ", i);
+        else { c = a + b; printf("%d ", c); a = b; b = c; }
+    }
+}</code></pre>
+        </div>
+        <div class="block">
+          <div class="block-label">OUTPUT</div>
+          <pre class="output-box"><code>Enter a Limit--19
+Fibonaaci Series are--
+
+0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181
+
+Process returned 19 (0x13)   execution time : 8.500 s
+Press any key to continue.</code></pre>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
